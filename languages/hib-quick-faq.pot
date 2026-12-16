@@ -1,0 +1,339 @@
+# Translations template for HIB Quick FAQ.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Quick FAQ
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Quick FAQ 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language-Team: Bokmål\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: product.php:95
+msgid "Accent color"
+msgstr ""
+
+#: panel.php:59
+msgid "Access denied."
+msgstr ""
+
+#: product.php:82
+msgid "Add direct links to answers"
+msgstr ""
+
+#: product.php:162
+msgid "Add question"
+msgstr ""
+
+#: hib-quick-faq.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr ""
+
+#: product.php:347
+msgid "All categories"
+msgstr ""
+
+#: product.php:64
+msgid "Allow only one open answer"
+msgstr ""
+
+#: product.php:117
+msgid "Animation time (ms)"
+msgstr ""
+
+#: product.php:38
+msgid "Appearance"
+msgstr ""
+
+#: product.php:89
+msgid "Background"
+msgstr ""
+
+#: product.php:45
+msgid "Cards"
+msgstr ""
+
+#: product.php:159 product.php:345
+msgid "Category"
+msgstr ""
+
+#: product.php:86
+msgid "Chevron"
+msgstr ""
+
+#: hib-quick-faq.php:202 panel.php:153
+msgid "Choose image"
+msgstr ""
+
+#: product.php:44
+msgid "Classic"
+msgstr ""
+
+#: product.php:356
+msgid "Collapse all"
+msgstr ""
+
+#: product.php:46
+msgid "Compact"
+msgstr ""
+
+#: product.php:114
+msgid "Corner radius (px)"
+msgstr ""
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr ""
+
+#: product.php:120
+msgid "Default questions for the shortcode"
+msgstr ""
+
+#: product.php:42
+msgid "Design"
+msgstr ""
+
+#: product.php:111
+msgid "Divider lines"
+msgstr ""
+
+#: product.php:283
+msgid "Do I need a ticket?|Show your invitation at the gate.|Tickets"
+msgstr ""
+
+#: product.php:164
+msgid "Duplicate question"
+msgstr ""
+
+#: product.php:133
+msgid ""
+"Enable only for original, visible answers with one accepted answer per "
+"question. Leave off if your SEO tool already includes them."
+msgstr ""
+
+#: product.php:74
+msgid "Enter 1 for the first question or 0 to start with all closed."
+msgstr ""
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr ""
+
+#: product.php:356
+msgid "Expand all"
+msgstr ""
+
+#: product.php:128
+msgid "FAQ group number"
+msgstr ""
+
+#: product.php:145
+msgid "FAQ question"
+msgstr ""
+
+#: product.php:132
+msgid "FAQPage structured data"
+msgstr ""
+
+#: product.php:102
+msgid "Font size (px)"
+msgstr ""
+
+#: product.php:50 product.php:327
+msgid "Frequently asked questions"
+msgstr ""
+
+#: product.php:85
+msgid "Icon"
+msgstr ""
+
+#: product.php:73
+msgid "Initially open question"
+msgstr ""
+
+#: product.php:105
+msgid "Inner spacing (px)"
+msgstr ""
+
+#: product.php:229
+msgid "Link to answer"
+msgstr ""
+
+#: panel.php:218
+msgid "Live preview"
+msgstr ""
+
+#: product.php:46
+msgid "Magazine"
+msgstr ""
+
+#: product.php:44
+msgid "Minimal"
+msgstr ""
+
+#: product.php:37
+msgid "Navigation"
+msgstr ""
+
+#: product.php:359
+msgid "No matching questions."
+msgstr ""
+
+#: product.php:78
+msgid "Number questions"
+msgstr ""
+
+#: product.php:121
+msgid ""
+"One row per question in this format — Question | Answer | Category. "
+"Categories are optional. For rich answers use the block."
+msgstr ""
+
+#: product.php:161
+msgid ""
+"Optional. Use letters and hyphens to keep the link stable when you rename"
+" the question."
+msgstr ""
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr ""
+
+#: product.php:45
+msgid "Outline"
+msgstr ""
+
+#: product.php:160
+msgid "Permanent link name"
+msgstr ""
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr ""
+
+#: product.php:86
+msgid "Plus and minus"
+msgstr ""
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: product.php:124
+msgid "Published post or page ID"
+msgstr ""
+
+#: product.php:158
+msgid "Question"
+msgstr ""
+
+#: product.php:359
+msgid "Questions found"
+msgstr ""
+
+#: hib-quick-faq.php:202
+msgid "Remove"
+msgstr ""
+
+#: product.php:165
+msgid "Remove question"
+msgstr ""
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr ""
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr ""
+
+#: product.php:99
+msgid "Sans serif"
+msgstr ""
+
+#: panel.php:224
+msgid "Save changes"
+msgstr ""
+
+#: product.php:56 product.php:341
+msgid "Search questions and answers"
+msgstr ""
+
+#: product.php:51
+msgid "Section heading"
+msgstr ""
+
+#: product.php:99
+msgid "Serif"
+msgstr ""
+
+#: panel.php:179
+msgid "Settings"
+msgstr ""
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr ""
+
+#: product.php:39
+msgid "Shortcode"
+msgstr ""
+
+#: product.php:69
+msgid "Show Expand all and Collapse all"
+msgstr ""
+
+#: product.php:60
+msgid "Show category filter"
+msgstr ""
+
+#: product.php:108
+msgid "Space between questions (px)"
+msgstr ""
+
+#: product.php:92
+msgid "Text color"
+msgstr ""
+
+#: product.php:99
+msgid "Theme"
+msgstr ""
+
+#: product.php:65
+msgid "This disables Expand all."
+msgstr ""
+
+#: product.php:86
+msgid "Triangle"
+msgstr ""
+
+#: product.php:98
+msgid "Typeface"
+msgstr ""
+
+#: product.php:52
+msgid "Use a distinct heading for each group. Leave empty to hide it."
+msgstr ""
+
+#: panel.php:196
+msgid "User guide"
+msgstr ""
+
+#: product.php:282
+msgid "Where do we meet?|At the garden gate.|Arrival"
+msgstr ""
+
+#: product.php:163
+msgid ""
+"Write answers with blocks. Move or duplicate questions using their block "
+"toolbar."
+msgstr ""
+

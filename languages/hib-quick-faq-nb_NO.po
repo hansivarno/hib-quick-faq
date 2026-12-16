@@ -1,0 +1,349 @@
+# Norwegian Bokmål (Norway) translations for HIB Quick FAQ.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Quick FAQ
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Quick FAQ 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: product.php:95
+msgid "Accent color"
+msgstr "Aksentfarge"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: product.php:82
+msgid "Add direct links to answers"
+msgstr "Legg til direktelenker til svarene"
+
+#: product.php:162
+msgid "Add question"
+msgstr "Legg til spørsmål"
+
+#: hib-quick-faq.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:347
+msgid "All categories"
+msgstr "Alle kategorier"
+
+#: product.php:64
+msgid "Allow only one open answer"
+msgstr "Tillat bare ett åpent svar"
+
+#: product.php:117
+msgid "Animation time (ms)"
+msgstr "Animasjonstid (ms)"
+
+#: product.php:38
+msgid "Appearance"
+msgstr "Utseende"
+
+#: product.php:89
+msgid "Background"
+msgstr "Bakgrunn"
+
+#: product.php:45
+msgid "Cards"
+msgstr "Kort"
+
+#: product.php:159 product.php:345
+msgid "Category"
+msgstr "Kategori"
+
+#: product.php:86
+msgid "Chevron"
+msgstr "Pil"
+
+#: hib-quick-faq.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: product.php:44
+msgid "Classic"
+msgstr "Klassisk"
+
+#: product.php:356
+msgid "Collapse all"
+msgstr "Lukk alle"
+
+#: product.php:46
+msgid "Compact"
+msgstr "Kompakt"
+
+#: product.php:114
+msgid "Corner radius (px)"
+msgstr "Hjørneradius (px)"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:120
+msgid "Default questions for the shortcode"
+msgstr "Standardspørsmål for kortkoden"
+
+#: product.php:42
+msgid "Design"
+msgstr "Design"
+
+#: product.php:111
+msgid "Divider lines"
+msgstr "Skillelinjer"
+
+#: product.php:283
+msgid "Do I need a ticket?|Show your invitation at the gate.|Tickets"
+msgstr "Trenger jeg billett?|Vis invitasjonen ved porten.|Billetter"
+
+#: product.php:164
+msgid "Duplicate question"
+msgstr "Dupliser spørsmål"
+
+#: product.php:133
+msgid ""
+"Enable only for original, visible answers with one accepted answer per "
+"question. Leave off if your SEO tool already includes them."
+msgstr ""
+"Slå bare på for egne, synlige svar med ett godkjent svar per spørsmål. La"
+" være avslått når SEO-verktøyet allerede har dem med."
+
+#: product.php:74
+msgid "Enter 1 for the first question or 0 to start with all closed."
+msgstr "Velg 1 for første spørsmål eller 0 for å starte med alle lukket."
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:356
+msgid "Expand all"
+msgstr "Åpne alle"
+
+#: product.php:128
+msgid "FAQ group number"
+msgstr "Nummer på spørsmålsgruppe"
+
+#: product.php:145
+msgid "FAQ question"
+msgstr "FAQ-spørsmål"
+
+#: product.php:132
+msgid "FAQPage structured data"
+msgstr "Strukturerte FAQPage-data"
+
+#: product.php:102
+msgid "Font size (px)"
+msgstr "Skriftstørrelse (px)"
+
+#: product.php:50 product.php:327
+msgid "Frequently asked questions"
+msgstr "Vanlige spørsmål"
+
+#: product.php:85
+msgid "Icon"
+msgstr "Ikon"
+
+#: product.php:73
+msgid "Initially open question"
+msgstr "Åpent spørsmål ved innlasting"
+
+#: product.php:105
+msgid "Inner spacing (px)"
+msgstr "Innvendig avstand (px)"
+
+#: product.php:229
+msgid "Link to answer"
+msgstr "Lenke til svar"
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:46
+msgid "Magazine"
+msgstr "Magasin"
+
+#: product.php:44
+msgid "Minimal"
+msgstr "Minimalistisk"
+
+#: product.php:37
+msgid "Navigation"
+msgstr "Navigasjon"
+
+#: product.php:359
+msgid "No matching questions."
+msgstr "Ingen spørsmål passer til søket."
+
+#: product.php:78
+msgid "Number questions"
+msgstr "Nummerer spørsmålene"
+
+#: product.php:121
+msgid ""
+"One row per question in this format — Question | Answer | Category. "
+"Categories are optional. For rich answers use the block."
+msgstr ""
+"Skriv ett spørsmål per linje slik — Spørsmål | Svar | Kategori. Kategori "
+"er valgfritt. Bruk blokken for formaterte svar."
+
+#: product.php:161
+msgid ""
+"Optional. Use letters and hyphens to keep the link stable when you rename"
+" the question."
+msgstr ""
+"Valgfritt. Bruk bokstaver og bindestrek for å holde lenken stabil når "
+"spørsmålet endres."
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: product.php:45
+msgid "Outline"
+msgstr "Omriss"
+
+#: product.php:160
+msgid "Permanent link name"
+msgstr "Navn på permanent lenke"
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: product.php:86
+msgid "Plus and minus"
+msgstr "Pluss og minus"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: product.php:124
+msgid "Published post or page ID"
+msgstr "ID for publisert innlegg eller side"
+
+#: product.php:158
+msgid "Question"
+msgstr "Spørsmål"
+
+#: product.php:359
+msgid "Questions found"
+msgstr "Antall treff"
+
+#: hib-quick-faq.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: product.php:165
+msgid "Remove question"
+msgstr "Fjern spørsmål"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: product.php:99
+msgid "Sans serif"
+msgstr "Uten seriffer"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: product.php:56 product.php:341
+msgid "Search questions and answers"
+msgstr "Søk i spørsmål og svar"
+
+#: product.php:51
+msgid "Section heading"
+msgstr "Seksjonsoverskrift"
+
+#: product.php:99
+msgid "Serif"
+msgstr "Med seriffer"
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:39
+msgid "Shortcode"
+msgstr "Kortkode"
+
+#: product.php:69
+msgid "Show Expand all and Collapse all"
+msgstr "Vis Åpne alle og Lukk alle"
+
+#: product.php:60
+msgid "Show category filter"
+msgstr "Vis kategorifilter"
+
+#: product.php:108
+msgid "Space between questions (px)"
+msgstr "Mellomrom mellom spørsmål (px)"
+
+#: product.php:92
+msgid "Text color"
+msgstr "Tekstfarge"
+
+#: product.php:99
+msgid "Theme"
+msgstr "Tema"
+
+#: product.php:65
+msgid "This disables Expand all."
+msgstr "Dette slår av Åpne alle."
+
+#: product.php:86
+msgid "Triangle"
+msgstr "Trekant"
+
+#: product.php:98
+msgid "Typeface"
+msgstr "Skrifttype"
+
+#: product.php:52
+msgid "Use a distinct heading for each group. Leave empty to hide it."
+msgstr "Bruk en egen overskrift for hver gruppe. La stå tomt for å skjule den."
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+
+#: product.php:282
+msgid "Where do we meet?|At the garden gate.|Arrival"
+msgstr "Hvor møtes vi?|Ved hageporten.|Ankomst"
+
+#: product.php:163
+msgid ""
+"Write answers with blocks. Move or duplicate questions using their block "
+"toolbar."
+msgstr ""
+"Skriv svar med blokker. Flytt eller dupliser spørsmålene fra "
+"verktøylinjen for blokken."
+
