@@ -3,7 +3,7 @@
  * Plugin Name: HIB Quick FAQ
  * Plugin URI: https://www.hansivar.no/hib-quick-faq.html
  * Description: Build a searchable FAQ accordion with categories, links to individual questions, and answers you can edit with blocks.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-quick-faq';
 const TITLE       = 'HIB Quick FAQ';
-const VERSION     = '1.0.1';
+const VERSION     = '1.0.2';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_quick_faq_options';
 const BLOCK       = 'hib/quick-faq';

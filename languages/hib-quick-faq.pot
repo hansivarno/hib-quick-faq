@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Quick FAQ 1.0.1\n"
+"Project-Id-Version: HIB Quick FAQ 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -21,7 +21,7 @@ msgstr ""
 msgid "Accent color"
 msgstr ""
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr ""
 
@@ -69,7 +69,7 @@ msgstr ""
 msgid "Chevron"
 msgstr ""
 
-#: hib-quick-faq.php:202 panel.php:153
+#: hib-quick-faq.php:202 panel.php:155
 msgid "Choose image"
 msgstr ""
 
@@ -89,7 +89,7 @@ msgstr ""
 msgid "Corner radius (px)"
 msgstr ""
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr ""
 
@@ -123,7 +123,7 @@ msgstr ""
 msgid "Enter 1 for the first question or 0 to start with all closed."
 msgstr ""
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
@@ -151,6 +151,10 @@ msgstr ""
 msgid "Frequently asked questions"
 msgstr ""
 
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+
 #: product.php:85
 msgid "Icon"
 msgstr ""
@@ -167,7 +171,7 @@ msgstr ""
 msgid "Link to answer"
 msgstr ""
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr ""
 
@@ -187,6 +191,10 @@ msgstr ""
 msgid "No matching questions."
 msgstr ""
 
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr ""
+
 #: product.php:78
 msgid "Number questions"
 msgstr ""
@@ -203,7 +211,7 @@ msgid ""
 " the question."
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Original settings restored."
 msgstr ""
 
@@ -215,7 +223,7 @@ msgstr ""
 msgid "Permanent link name"
 msgstr ""
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr ""
 
@@ -223,8 +231,12 @@ msgstr ""
 msgid "Plus and minus"
 msgstr ""
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: sharing.php:177
+msgid "Privacy policy"
 msgstr ""
 
 #: product.php:124
@@ -239,6 +251,10 @@ msgstr ""
 msgid "Questions found"
 msgstr ""
 
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr ""
+
 #: hib-quick-faq.php:202
 msgid "Remove"
 msgstr ""
@@ -247,11 +263,11 @@ msgstr ""
 msgid "Remove question"
 msgstr ""
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr ""
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr ""
 
@@ -259,7 +275,7 @@ msgstr ""
 msgid "Sans serif"
 msgstr ""
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr ""
 
@@ -275,12 +291,36 @@ msgstr ""
 msgid "Serif"
 msgstr ""
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
+msgstr ""
+
+#: sharing.php:174
+msgid "Share once"
+msgstr ""
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr ""
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr ""
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr ""
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr ""
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
 msgstr ""
 
 #: product.php:39
@@ -295,12 +335,32 @@ msgstr ""
 msgid "Show category filter"
 msgstr ""
 
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+
 #: product.php:108
 msgid "Space between questions (px)"
 msgstr ""
 
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+
 #: product.php:92
 msgid "Text color"
+msgstr ""
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
 msgstr ""
 
 #: product.php:99
@@ -323,7 +383,7 @@ msgstr ""
 msgid "Use a distinct heading for each group. Leave empty to hide it."
 msgstr ""
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
 msgstr ""
 
@@ -331,9 +391,17 @@ msgstr ""
 msgid "Where do we meet?|At the garden gate.|Arrival"
 msgstr ""
 
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr ""
+
 #: product.php:163
 msgid ""
 "Write answers with blocks. Move or duplicate questions using their block "
 "toolbar."
+msgstr ""
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
 msgstr ""
 
